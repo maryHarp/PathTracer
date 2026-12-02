@@ -1,0 +1,143 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|solutionrelative:Source\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\PROGRAM FILES\\MICROSOFT VISUAL STUDIO\\2022\\ENTERPRISE\\VC\\TOOLS\\MSVC\\14.44.35207\\INCLUDE\\CSTDLIB||{3B902123-F8A7-4915-9F01-361F908088D0}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|solutionrelative:Source\\Framebuffer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|solutionrelative:Source\\Framebuffer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|solutionrelative:Source\\Renderer.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{0CC5149D-0C31-440A-B783-37F8D29890E2}|PathTracer.vcxproj|solutionrelative:Source\\Renderer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cstdlib",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\VC\\Tools\\MSVC\\14.44.35207\\include\\cstdlib",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\VC\\Tools\\MSVC\\14.44.35207\\include\\cstdlib",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\VC\\Tools\\MSVC\\14.44.35207\\include\\cstdlib",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Enterprise\\VC\\Tools\\MSVC\\14.44.35207\\include\\cstdlib",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-02T03:05:12.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Framebuffer.cpp",
+              "DocumentMoniker": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.cpp",
+              "RelativeDocumentMoniker": "Source\\Framebuffer.cpp",
+              "ToolTip": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.cpp",
+              "RelativeToolTip": "Source\\Framebuffer.cpp",
+              "ViewState": "AgIAACwAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T03:04:07.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Framebuffer.h",
+              "DocumentMoniker": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.h",
+              "RelativeDocumentMoniker": "Source\\Framebuffer.h",
+              "ToolTip": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Framebuffer.h",
+              "RelativeToolTip": "Source\\Framebuffer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T03:03:42.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Renderer.cpp",
+              "DocumentMoniker": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.cpp",
+              "RelativeDocumentMoniker": "Source\\Renderer.cpp",
+              "ToolTip": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.cpp",
+              "RelativeToolTip": "Source\\Renderer.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T03:02:53.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Renderer.h",
+              "DocumentMoniker": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.h",
+              "RelativeDocumentMoniker": "Source\\Renderer.h",
+              "ToolTip": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Renderer.h",
+              "RelativeToolTip": "Source\\Renderer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T03:01:20.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Main.cpp",
+              "RelativeDocumentMoniker": "Source\\Main.cpp",
+              "ToolTip": "C:\\Users\\magray\\Pictures\\Neumont\\NeuQ5\\GAT350\\PathTracerRepo\\PathTracer\\Source\\Main.cpp",
+              "RelativeToolTip": "Source\\Main.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-02T02:49:14.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 31,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
